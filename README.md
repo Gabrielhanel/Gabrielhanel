@@ -41,7 +41,6 @@
 ├── <b>mobile/</b>      <a href="https://github.com/Gabrielhanel/globalImports">global-imports</a> · <a href="https://github.com/Gabrielhanel/rodometro-ts">rodometro-ts</a> · <a href="https://github.com/Gabrielhanel/holocron-archives">holocron-archives</a>
 ├── <b>ia/</b>          <a href="https://github.com/Gabrielhanel/jarvis">jarvis</a> · <a href="https://github.com/Gabrielhanel/job-insight-chat">job-insight</a> · <a href="https://github.com/Gabrielhanel/scriptorium">scriptorium</a>
 ├── <b>fullstack/</b>   <a href="https://github.com/Gabrielhanel/naco">naco</a>  (em andamento)
-└── <b>dados/</b>       <a href="https://github.com/Gabrielhanel/airflow-grupo-6">airflow-grupo-6</a> · <a href="https://github.com/Gabrielhanel/pipeline-cdc">pipeline-cdc</a>
 </pre>
 
 <div align="center">
